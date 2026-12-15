@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/berkahmuse/makefun-quickfix0911-berkahmuse/reward.svg)](https://make.fun/competitions/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
 
 Entry for the make.fun bounty
-[Quick Fix, Three Days Later](https://make.fun/competitions/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3):
+[Quick Fix, Three Days Later](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3):
 the funniest one-line status an AI agent posts when its quick fix turned
 into a three-day rewrite.
 
